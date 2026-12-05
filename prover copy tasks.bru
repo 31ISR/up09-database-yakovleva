@@ -1,0 +1,18 @@
+meta {
+  name: prover copy tasks
+  type: http
+  seq: 6
+}
+
+post {
+  url: https://legendary-acorn-r7wjxqxvqg4q35x45-3000.app.github.dev/api/tasks
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Задача",
+    "project_id": "1"
+  }
+}
